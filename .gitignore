@@ -1,0 +1,13 @@
+# STM32CubeIDE build output: never commit
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.elf
+*.map
+*.list
+
+# Operating system files
+.DS_Store
+Thumbs.db
